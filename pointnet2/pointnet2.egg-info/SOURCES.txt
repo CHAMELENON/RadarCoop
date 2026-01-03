@@ -1,0 +1,14 @@
+setup.py
+/home/zzbhhh/ssd/zhk/adverse_weather/V2X-R-master/opencood/pointnet2/_ext_src/src/ball_query.cpp
+/home/zzbhhh/ssd/zhk/adverse_weather/V2X-R-master/opencood/pointnet2/_ext_src/src/ball_query_gpu.cu
+/home/zzbhhh/ssd/zhk/adverse_weather/V2X-R-master/opencood/pointnet2/_ext_src/src/bindings.cpp
+/home/zzbhhh/ssd/zhk/adverse_weather/V2X-R-master/opencood/pointnet2/_ext_src/src/group_points.cpp
+/home/zzbhhh/ssd/zhk/adverse_weather/V2X-R-master/opencood/pointnet2/_ext_src/src/group_points_gpu.cu
+/home/zzbhhh/ssd/zhk/adverse_weather/V2X-R-master/opencood/pointnet2/_ext_src/src/interpolate.cpp
+/home/zzbhhh/ssd/zhk/adverse_weather/V2X-R-master/opencood/pointnet2/_ext_src/src/interpolate_gpu.cu
+/home/zzbhhh/ssd/zhk/adverse_weather/V2X-R-master/opencood/pointnet2/_ext_src/src/sampling.cpp
+/home/zzbhhh/ssd/zhk/adverse_weather/V2X-R-master/opencood/pointnet2/_ext_src/src/sampling_gpu.cu
+pointnet2.egg-info/PKG-INFO
+pointnet2.egg-info/SOURCES.txt
+pointnet2.egg-info/dependency_links.txt
+pointnet2.egg-info/top_level.txt
